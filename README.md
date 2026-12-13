@@ -90,7 +90,8 @@ docker run -d \
 
 Open <https://localhost:3001> and accept the self-signed certificate. Images
 are published to `ghcr.io/avcabal/losslesscut` on tag (see
-`.github/workflows/build-image.yml`).
+`.github/workflows/build-image.yml`). Tags are CalVer `YY.MM.patch`,
+independent of the LosslessCut version.
 
 The web UI has no login by default. Set `CUSTOM_USER` and `PASSWORD`, or put
 the container behind an authenticating reverse proxy, before exposing it
